@@ -116,10 +116,10 @@ h2::after{content:'';display:block;height:5px;width:0;border-radius:5px;backgrou
 @media(max-width:860px){.intro{grid-template-columns:1fr}}
 /* Mobile layout */
 @media(max-width:860px){
- .hero{min-height:0;padding:5.5rem 0 3rem;clip-path:polygon(0 0,100% 0,100% 97%,0 100%)}
+ .hero{min-height:0;align-items:flex-start;padding:5.25rem 0 1.5rem;clip-path:polygon(0 0,100% 0,100% 97%,0 100%)}
  .hero-in{grid-template-columns:minmax(0,1fr);gap:1.25rem;padding:0 1.25rem}
  .hero-t{order:0}
- .hero-art{order:1;min-height:220px;padding:.25rem}
+ .hero-art{order:1;min-height:0;padding:.25rem}
  .frame{width:min(52vw,250px);aspect-ratio:3/4}
  .c1{left:4%}.c2{right:4%}
  .nav{padding:.55rem 1rem}
@@ -128,7 +128,7 @@ h2::after{content:'';display:block;height:5px;width:0;border-radius:5px;backgrou
  .nav nav a{min-height:44px;display:flex;align-items:center}
  .burger{display:block;font-size:1.35rem}
  .grid8,.bento{grid-template-columns:repeat(2,minmax(0,1fr))}
- .sec{padding:3rem 1rem}
+ .sec{padding:2.25rem 1rem}
  .wrap{padding-left:1rem;padding-right:1rem}
  .hero-in{padding-left:1rem;padding-right:1rem}
  .phead{padding:7rem 0 3.5rem}
@@ -139,14 +139,14 @@ h2::after{content:'';display:block;height:5px;width:0;border-radius:5px;backgrou
 @media(max-width:560px){
  .grid2,.grid3,.grid4{grid-template-columns:minmax(0,1fr)}
  .tcard h3{width:100%;overflow-wrap:anywhere}
- .hero{padding-top:5rem;padding-bottom:2.5rem}
+ .hero{padding-top:4.75rem;padding-bottom:1.25rem}
  .hero-in{gap:.9rem}
  .hero h1{font-size:clamp(2.15rem,10vw,3rem);line-height:1.08}
  .hero p.mot{font-size:1.55rem;margin-top:.65rem}
  .eyebrow{font-size:.68rem;letter-spacing:.14em}
  .row{gap:.7rem;margin-top:1.1rem}
  .row .btn{padding:.75rem 1rem;font-size:.9rem}
- .hero-art{min-height:190px}
+ .hero-art{min-height:0}
  .frame{width:min(50vw,190px);aspect-ratio:3/4;border-width:3px;box-shadow:8px 8px 0 var(--ye),0 18px 30px var(--sh)}
  .chip{padding:.35rem .75rem;font-size:.82rem}
  .c1{top:8%;left:0}.c2{right:0}.c3{bottom:4%;left:4%}
